@@ -96,7 +96,27 @@ python main.py
 
 ## 📸 Screenshots
 
-Screenshots will be added soon.
+### 1. Webcam Interface
+
+![Webcam Interface](assets/webcam-interface.png)
+
+---
+
+### 2. Open Palm – Play Gesture
+
+![Open Palm Play](assets/open-palm-play.png)
+
+---
+
+### 3. Closed Fist – Pause Gesture
+
+![Fist Pause](assets/fist-pause.png)
+
+---
+
+### 4. Volume Control
+
+![Volume Control](assets/volume-control.png)
 
 ---
 
