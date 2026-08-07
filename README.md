@@ -142,9 +142,11 @@ python main.py
 
 ## 🏆 Achievement
 
-🥇 Winner – Software Project Expo 2024–25
+🥇 **Winner – Software Project Expo 2024–25**
 
-This project was recognized for implementing an innovative AI-based touch-free media control system using computer vision.
+This project was recognized as the **Winner** at the **Software Project Expo 2024–25** for implementing an innovative AI-powered touch-free media control system using computer vision.
+
+![Winner Certificate](assets/winner-certificate.jpg)
 
 ---
 
