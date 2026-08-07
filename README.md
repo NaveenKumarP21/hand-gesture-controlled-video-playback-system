@@ -43,13 +43,22 @@ The system uses a webcam to detect hand movements and converts them into media c
 
 ## 📂 Project Structure
 
+```text
 Hand-Gesture-Controlled-Video-Playback-System/
-
-│── main.py
-
-│── requirements.txt
-
-│── README.md
+│
+├── assets/
+│   ├── fist-pause.png
+│   ├── open-palm-play.png
+│   ├── project-demo.mp4
+│   ├── volume-control.png
+│   ├── webcam-interface.png
+│   └── winner-certificate.jpg
+│
+├── .gitignore
+├── main.py
+├── README.md
+└── requirements.txt
+```
 
 ---
 
